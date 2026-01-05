@@ -4,6 +4,7 @@ import { CoursesTool } from "./tools/CourseTool.js";
 import { BlogTool } from "./tools/BlogTool.js";
 import { ResourceTool } from "./tools/ResourceTool.js";
 import { ReminderTool } from "./tools/ReminderTool.js";
+import { ProgressTool } from "./tools/ProgressTool.js";
 
 const server = new McpServer({
   name: "interviewready",
@@ -18,6 +19,7 @@ new CoursesTool(server)
 new BlogTool(server)
 new ResourceTool(server)
 new ReminderTool(server)
+new ProgressTool(server)
 
 async function main() {
   const transport = new StdioServerTransport();

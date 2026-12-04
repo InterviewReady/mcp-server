@@ -8,10 +8,6 @@ import { ReminderTool } from "./tools/ReminderTool.js";
 const server = new McpServer({
   name: "interviewready",
   version: "1.0.0",
-  capabilities: {
-    resources: {},
-    tools: {},
-  },
 });
 
 new CoursesTool(server)
